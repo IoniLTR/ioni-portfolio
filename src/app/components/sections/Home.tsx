@@ -2,8 +2,13 @@
 
 import { type CSSProperties, useEffect, useRef } from "react";
 import Image from "next/image";
-import LiquidEther from "@/app/components/backgrounds/LiquidEther";
+import dynamic from "next/dynamic";
 import { useLanguage } from "@/app/components/i18n/LanguageProvider";
+
+const LiquidEther = dynamic(() => import("@/app/components/backgrounds/LiquidEther"), {
+    ssr: false,
+});
+
 
 const liquidButtonClass =
     "home-cta glass-form-submit group inline-flex h-[68px] w-[68px] sm:h-[78px] sm:w-[78px] md:h-[90px] md:w-[90px] lg:h-[142px] lg:w-[142px] items-center justify-center rounded-[20px] md:rounded-[24px] lg:rounded-[28px] transition-transform duration-300 hover:scale-[1.03] active:scale-95";

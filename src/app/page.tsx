@@ -7,15 +7,12 @@ import type { ContactStatus } from "./components/sections/Contact";
 import { LanguageProvider, type Locale } from "./components/i18n/LanguageProvider";
 import LocalizedText from "./components/i18n/LocalizedText";
 import ThemeToggle from "./components/theme/ThemeToggle";
+import { HomeClient, ProjetsClient, ParcoursClient, FooterClient } from "./components/ClientOnlyComponents";
 
-const Home = dynamic(() => import("./components/sections/Home"));
 const Biographie = dynamic(() => import("./components/sections/Biographie"));
 const Tech = dynamic(() => import("./components/sections/Tech"));
-const Projets = dynamic(() => import("./components/sections/Projects"));
-const Parcours = dynamic(() => import("./components/sections/Parcours"));
 const CompetenceMatrix = dynamic(() => import("./components/sections/CompetenceMatrix"));
 const Contact = dynamic(() => import("./components/sections/Contact"));
-const Footer = dynamic(() => import("./components/sections/Footer"));
 
 type PageSearchParams = Record<string, string | string[] | undefined>;
 
@@ -71,7 +68,7 @@ export default async function Page({ searchParams }: PageProps) {
 
         {/* IMPORTANT: offset exact pour démarrer juste sous le header fixe */}
         <main style={{ paddingTop: "var(--header-height)" }}>
-          <Home />
+          <HomeClient />
 
           <ProgressiveSection id="biographie" rootMargin="0px 0px 280px 0px" placeholderMinHeight="95vh">
             <Biographie />
@@ -86,12 +83,12 @@ export default async function Page({ searchParams }: PageProps) {
               <h2 className="text-[50px] text-center uppercase text-[rgb(var(--c4))] whitespace-nowrap mt-50 md:text-[100px]">
                 <LocalizedText fr="Mes Projets" en="My Projects" />
               </h2>
-              <Projets />
+              <ProjetsClient />
             </>
           </ProgressiveSection>
 
           <ProgressiveSection id="parcours" rootMargin="0px 0px 180px 0px" placeholderMinHeight="95vh">
-            <Parcours />
+            <ParcoursClient />
           </ProgressiveSection>
 
           <ProgressiveSection id="competences" rootMargin="0px 0px 220px 0px" placeholderMinHeight="120vh">
@@ -102,7 +99,7 @@ export default async function Page({ searchParams }: PageProps) {
             <Contact status={contactStatus} />
           </ProgressiveSection>
 
-          <Footer />
+          <FooterClient />
         </main>
       </PageLoader>
     </LanguageProvider>

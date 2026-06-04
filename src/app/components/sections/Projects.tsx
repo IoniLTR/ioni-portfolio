@@ -695,7 +695,7 @@ const ProjectDisplay = () => {
                 <GlassCardShape rotX={mouseRotation.x} rotY={mouseRotation.y} side="front" />
                 <div className="relative z-10 flex flex-col items-center h-full p-4 pt-[6%]">
                   <div className="projects-center-media relative w-[355px] h-[386px] overflow-hidden bg-[rgb(var(--c1))]/50" style={{ clipPath: "url(#videoClip)" }}>
-                    <video key={displayProject.id} autoPlay loop muted playsInline preload="metadata" className="absolute inset-0 h-full w-full object-cover">
+                    <video key={displayProject.id} autoPlay loop muted playsInline preload="none" poster={toProjectPreviewImage(displayProject.video)} className="absolute inset-0 h-full w-full object-cover">
                       <source src={displayProject.video} type="video/mp4" />
                     </video>
                     <div aria-hidden="true" className="projects-center-dim absolute inset-0 z-10 bg-[rgb(var(--c1))]/45" />

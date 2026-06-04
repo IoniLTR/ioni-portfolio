@@ -163,6 +163,7 @@ export default function Parcours() {
   const currentProgressDesktop = useRef(0);
   const targetProgressMobile = useRef(0);
   const currentProgressMobile = useRef(0);
+  const isVisibleRef = useRef(false);
 
   const lerpFactor = 0.06;
 
@@ -196,6 +197,12 @@ export default function Parcours() {
     const mobileVideo = mobileVideoRef.current;
 
     const renderFrame = () => {
+      // Skip animation quand hors viewport pour économiser le CPU
+      if (!isVisibleRef.current) {
+        animationFrameRef.current = requestAnimationFrame(renderFrame);
+        return;
+      }
+
       const isMobile = window.innerWidth < 1024;
 
       if (isMobile) {
@@ -329,11 +336,26 @@ export default function Parcours() {
     };
   }, [parcoursList]);
 
+  // Pause le RAF quand la section est hors viewport pour économiser le CPU
+  useEffect(() => {
+    const sectionEl = containerRef.current ?? mobileContainerRef.current;
+    if (!sectionEl) return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        isVisibleRef.current = entries.some((e) => e.isIntersecting);
+      },
+      { rootMargin: "200px 0px 200px 0px", threshold: 0 },
+    );
+    observer.observe(sectionEl);
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <section className="w-full bg-background">
       <div ref={mobileContainerRef} className="relative h-[900vh] lg:hidden">
         <div className="sticky top-0 h-screen overflow-hidden">
-          <video ref={mobileVideoRef} muted playsInline preload="metadata" className="absolute inset-0 h-full w-full object-cover opacity-55">
+          <video ref={mobileVideoRef} muted playsInline preload="metadata" poster="/images/parcours/video/parcours-poster.webp" className="absolute inset-0 h-full w-full object-cover opacity-55">
             <source src="/images/parcours/video/parcours.mp4" type="video/mp4" />
           </video>
           <div className="absolute inset-0 bg-background/55" />
@@ -389,7 +411,7 @@ export default function Parcours() {
 
       <div ref={containerRef} className="relative hidden h-[800vh] w-full lg:block">
         <div className="sticky top-0 flex h-screen min-h-[600px] w-full items-center justify-center overflow-hidden">
-          <video ref={videoRef} muted playsInline preload="metadata" className="absolute inset-0 h-full w-full object-cover z-0 opacity-60">
+          <video ref={videoRef} muted playsInline preload="metadata" poster="/images/parcours/video/parcours-poster.webp" className="absolute inset-0 h-full w-full object-cover z-0 opacity-60">
             <source src="/images/parcours/video/parcours.mp4" type="video/mp4" />
           </video>
           {/* Gradient top – fondu vers bg */}
