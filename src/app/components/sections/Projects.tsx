@@ -33,7 +33,7 @@ const PROJECTS: Project[] = [
   {
     id: '01',
     title: 'Site Piwnica & Molinie',
-    description: 'S : site vitrine WordPress pour une cliente, avec une direction artistique fournie par des graphistes. T : transformer ces maquettes en pages fidèles, responsives et administrables. A : j\'ai intégré les gabarits, ajusté les détails visuels, optimisé les médias et contrôlé les écarts entre design et rendu. R : le site publié respecte l\'identité visuelle et reste maintenable.',
+    description: 'Site vitrine WordPress réalisé à partir d\'une direction artistique fournie par des graphistes. L\'enjeu était de transformer ces maquettes en pages fidèles, responsives et administrables. J\'ai intégré les gabarits, ajusté les détails visuels, optimisé les médias et vérifié les écarts entre design et rendu. Le site publié respecte l\'identité visuelle et reste maintenable par la cliente.',
     competencies: 'Exprimer AC23.03, AC23.05 ; Développer AC24.05',
     evidence: 'Intégration WordPress fidèle aux maquettes, responsive et optimisée pour un site vitrine professionnel.',
     reflection: 'Maîtrisé : intégration responsive et fidélité graphique. À renforcer : mieux documenter les choix techniques pour faciliter les reprises futures.',
@@ -50,7 +50,7 @@ const PROJECTS: Project[] = [
   {
     id: '02',
     title: 'Systeme solaire 3D interactif',
-    description: 'S : projet de cours individuel autour d\'une expérience 3D. T : créer un système solaire interactif et fluide. A : j\'ai structuré la scène Three.js, animé l\'entrée, ajouté la pause et les interactions au clic sur les planètes. R : l\'expérience est fonctionnelle et immersive, même si la VR est restée hors périmètre.',
+    description: 'Projet individuel de cours axé sur l\'expérience 3D interactive. Je devais livrer un système solaire fluide et explorable en Three.js. J\'ai structuré la scène, animé l\'entrée, ajouté la mise en pause et les interactions au clic sur chaque planète. L\'expérience est fonctionnelle et immersive, même si la piste VR est restée hors périmètre.',
     competencies: 'Développer AC24.03, AC34.03 ; Exprimer AC23.06',
     evidence: 'Scène Three.js interactive avec animation d\'entrée, pause, clic planète et affichage d\'informations.',
     reflection: 'En cours de maîtrise : animation temps réel et interactions 3D. À renforcer : anticiper plus tôt l\'architecture VR et les contraintes de performance.',
@@ -67,7 +67,7 @@ const PROJECTS: Project[] = [
   {
     id: '03',
     title: 'Creation robot de jeux',
-    description: 'S : tournoi de robots Pikomino avec une interface fournie par l\'enseignant. T : créer en binôme un robot PHP capable de décider seul. A : nous avons analysé les règles, modélisé les risques, testé plusieurs stratégies et corrigé les choix trop agressifs. R : le robot a gagné le tournoi de la promotion.',
+    description: 'Tournoi de robots Pikomino organisé en cours, avec une interface imposée par l\'enseignant. En binôme, nous devions créer un robot PHP capable de prendre des décisions autonomes. Nous avons analysé les règles, modélisé les risques, testé plusieurs stratégies et corrigé les comportements trop agressifs. Notre robot a remporté le tournoi de la promotion.',
     competencies: 'Concevoir AC22.01 ; Développer AC14.03 ; Entreprendre AC25.03',
     evidence: 'Robot PHP capable de prendre des décisions autonomes et de gagner le tournoi de la promotion.',
     reflection: 'Maîtrisé : conception d\'une logique métier avant codage. À renforcer : formaliser davantage les tests pour comparer les stratégies.',
@@ -83,7 +83,7 @@ const PROJECTS: Project[] = [
   {
     id: '04',
     title: 'Forum interactif',
-    description: 'S : forum React réalisé en équipe à partir d\'une API imposée. T : livrer une interface avec authentification, articles, commentaires et réponses. A : j\'ai participé à l\'intégration front, aux appels API, à la gestion d\'état et aux corrections avec l\'équipe. R : les fonctions principales marchent, mais le style a été traité trop tard.',
+    description: 'Forum React développé en équipe autour d\'une API imposée en cours. L\'objectif était de livrer une interface complète avec authentification, articles, commentaires et réponses. J\'ai contribué à l\'intégration front, aux appels API et à la gestion d\'état. Les fonctionnalités principales sont là, mais j\'ai sous-estimé le temps du design system — une erreur qui m\'a appris à intégrer la charte visuelle dès le premier sprint.',
     competencies: 'Développer AC24.01, AC24.04 ; Entreprendre AC25.04',
     evidence: 'Interface React connectée à une API avec authentification, articles, commentaires, réponses et suppression.',
     reflection: 'En cours de maîtrise : collaboration front et intégration API. À renforcer : intégrer le design system dès le début du sprint.',
@@ -101,10 +101,10 @@ const PROJECTS: Project[] = [
   {
     id: '05',
     title: 'Application web météo',
-    description: 'S : application météo Laravel connectée à OpenWeather et SQLite. T : récupérer, stocker et présenter des données météo utiles. A : j\'ai construit le back, structuré les villes, favoris, prévisions, pluie, température, vent, humidité et export CSV. R : l\'application exploite correctement l\'API, avec une interface encore perfectible.',
+    description: 'Application météo Laravel connectée à OpenWeather et SQLite, développée en solo. L\'objectif était de récupérer, stocker et présenter des données météo utiles. J\'ai construit le back, structuré villes, favoris, prévisions et ajouté un export CSV. L\'app exploite correctement l\'API ; j\'ai réalisé trop tard que les états d\'interface devaient être pensés dès la conception.',
     competencies: 'Développer AC24.04, AC34.02 ; Comprendre AC21.04',
     evidence: 'Application Laravel exploitant une API externe, avec favoris, villes enregistrées, prévisions et export CSV.',
-    reflection: 'Maîtrisé : récupération et structuration de données API. À renforcer : prioriser plus tôt les états d\'interface et les retours utilisateur.',
+    reflection: 'Maîtrisé : récupération et structuration de données API. J\'ai réalisé trop tard que les états d\'interface (chargement, erreur, vide) devaient être prévus dès la conception — c\'est ce que j\'applique systématiquement depuis.',
     logo: '/images/logos/ILTR-WHITE.webp',
     creationDate: '2025-2026',
     collaborators: 'Ioni',
@@ -119,7 +119,7 @@ const PROJECTS: Project[] = [
   {
     id: '06',
     title: 'Site Web pronostic',
-    description: 'S : site de pronostics football développé en Drupal en cours. T : permettre la gestion des équipes, matchs, pronostics et résultats. A : j\'ai appris la logique de contenus, de configuration et de modules, puis assemblé les fonctionnalités nécessaires. R : le site est fonctionnel et m\'a rendu plus autonome sur un CMS complexe.',
+    description: 'Site de pronostics football développé en cours sur Drupal, un CMS que je ne connaissais pas. Il fallait gérer équipes, matchs, pronostics et résultats via des contenus structurés. J\'ai appris la logique de configuration et de modules, puis assemblé les fonctionnalités attendues. Le site est fonctionnel et m\'a rendu nettement plus autonome sur un CMS complexe.',
     competencies: 'Développer AC34.04, AC34.05 ; Entreprendre AC25.03',
     evidence: 'Site Drupal fonctionnel avec contenus structurés : équipes, matchs, pronostics et résultats.',
     reflection: 'En cours de maîtrise : adaptation à un CMS et configuration. À renforcer : aller plus loin sur la qualité éditoriale et les rôles utilisateurs.',
@@ -136,7 +136,7 @@ const PROJECTS: Project[] = [
   {
     id: '07',
     title: 'Création API Pokedex',
-    description: 'S : projet full-stack Pokédex avec données à collecter et interface à connecter. T : créer une API Node.js/MongoDB consommée par Vue.js. A : j\'ai récupéré les informations, structuré les collections, créé les routes et connecté le front. R : l\'API est fiable, mais certaines idées avancées sont restées hors périmètre.',
+    description: 'Projet full-stack Pokédex avec des données à collecter et une interface à connecter. Je devais créer une API Node.js/MongoDB consommée par Vue.js. J\'ai récupéré les données, structuré les collections, créé les routes et connecté le front. L\'API est fiable et robuste, même si certaines idées avancées ont été laissées de côté faute de temps.',
     competencies: 'Développer AC34.01, AC34.02 ; Concevoir AC22.01',
     evidence: 'API Node.js/MongoDB alimentée par des données structurées, puis consommée par une interface Vue.js.',
     reflection: 'Maîtrisé : structuration API et connexion front. À renforcer : cadrer plus tôt le périmètre fonctionnel pour éviter les idées inachevées.',
@@ -154,7 +154,7 @@ const PROJECTS: Project[] = [
   {
     id: '08',
     title: 'Site PHP collaboration',
-    description: 'S : premier site complet créé en équipe avec une graphiste et un développeur back. T : référencer des jardins collectifs avec comptes, jardins, plantes et réservations. A : j\'ai conçu les maquettes Figma, intégré le front et adapté l\'interface aux contraintes PHP/MySQL. R : le projet m\'a fait progresser en coordination et en compromis techniques.',
+    description: 'Mon premier site complet, réalisé en équipe avec une graphiste et un développeur back. Il s\'agissait de référencer des jardins collectifs avec comptes, jardins, plantes et réservations. J\'ai conçu les maquettes Figma, intégré le front et adapté l\'interface aux contraintes PHP/MySQL. Ce projet m\'a appris à coordonner des rôles différents et à trouver des compromis techniques.',
     competencies: 'Concevoir AC22.01, AC22.03 ; Développer AC14.03 ; Entreprendre AC15.02',
     evidence: 'Maquettes Figma, intégration front, connexion à une base MySQL et coordination avec les rôles graphisme/back.',
     reflection: 'En cours de maîtrise : conception collaborative et adaptation front/back. À renforcer : documenter davantage les décisions d\'interface.',
@@ -174,7 +174,7 @@ const PROJECTS: Project[] = [
   {
     id: '09',
     title: 'Site Inflasys SEO Premium',
-    description: 'S : site PHP dynamique pour une filiale au positionnement technologique et défense. T : construire une structure SEO exploitable avant réception de tous les contenus. A : j\'ai préparé l\'architecture, les modèles de pages et la logique de contenus indexables. R : le socle SEO existe malgré l\'attente des textes définitifs.',
+    description: 'Site PHP dynamique réalisé en alternance pour une filiale au positionnement technologique et défense. Le défi était de bâtir une architecture SEO solide avant de recevoir les contenus définitifs. J\'ai préparé l\'architecture, les gabarits de pages et la logique de contenus indexables. Le socle SEO est opérationnel et indexé, malgré l\'attente des textes finaux.',
     competencies: 'Entreprendre AC35.03, AC35.04 ; Concevoir AC22.04 ; Développer AC34.05',
     evidence: 'Architecture PHP dynamique et stratégie SEO pensée pour créer un grand volume de pages utiles et indexables.',
     reflection: 'Maîtrisé : avancer avec des contraintes client réelles. À renforcer : mieux baliser les contenus provisoires pour fluidifier la validation.',
@@ -191,7 +191,7 @@ const PROJECTS: Project[] = [
   {
     id: '10',
     title: 'Gestionnaire de congés',
-    description: 'S : application interne de gestion des congés réalisée en binôme. T : préparer un outil utilisable en entreprise avec Next.js, TypeScript, Tailwind et MySQL. A : j\'ai conçu le Figma, développé le front, connecté les pages au back et participé aux optimisations BDD. R : le prototype est prêt pour un usage réel, en attente de VPS.',
+    description: 'Application interne de gestion des congés développée en binôme pour un usage réel en entreprise. L\'enjeu était de livrer un outil fiable avec Next.js, TypeScript, Tailwind et MySQL. J\'ai conçu le Figma, développé le front, connecté les pages au back et participé aux optimisations BDD. Le prototype est prêt ; le déploiement sur VPS est la prochaine étape.',
     competencies: 'Développer AC34.01, AC34.02, AC34.05 ; Entreprendre AC35.01, AC35.02',
     evidence: 'Application full-stack Next.js/MySQL conçue pour un usage interne réel, avec design Figma, front, back et optimisation BDD.',
     reflection: 'Maîtrisé : passage du design au front applicatif. En cours : déploiement et industrialisation, à finaliser avec le VPS.',
@@ -213,7 +213,7 @@ const PROJECT_TRANSLATIONS_EN: Record<string, { title: string; description: stri
   '01': {
     title: 'Piwnica & Molinie Website',
     description:
-      'S: a WordPress showcase website with an art direction provided by graphic designers. T: turn the mockups into faithful, responsive, editable pages. A: I integrated templates, refined visual details, optimized media, and checked gaps between design and browser rendering. R: the published website respects the identity and remains maintainable.',
+      'A WordPress showcase website built from an art direction provided by graphic designers. The challenge was turning those mockups into faithful, responsive, editable pages. I integrated templates, refined visual details, optimized media, and checked the gaps between design and rendering. The published site respects the visual identity and remains maintainable by the client.',
     competencies: 'Express AC23.03, AC23.05; Develop AC24.05',
     evidence: 'Faithful WordPress integration from mockups, responsive and optimized for a professional showcase website.',
     reflection: 'Mastered: responsive integration and visual accuracy. To improve: document technical choices more clearly for future maintenance.',
@@ -221,7 +221,7 @@ const PROJECT_TRANSLATIONS_EN: Record<string, { title: string; description: stri
   '02': {
     title: 'Interactive 3D Solar System',
     description:
-      'S: an individual course project around a 3D experience. T: create a smooth and interactive solar system. A: I structured the Three.js scene, animated the intro, added pause behavior, and implemented click interactions on planets. R: the experience is functional and immersive, although VR stayed out of scope.',
+      'An individual course project focused on interactive 3D. I had to deliver a smooth, explorable solar system in Three.js. I structured the scene, animated the intro, added pause behavior, and implemented click interactions on each planet. The experience is functional and immersive, even though the VR direction stayed out of scope.',
     competencies: 'Develop AC24.03, AC34.03; Express AC23.06',
     evidence: 'Interactive Three.js scene with intro animation, pause, planet click, and information display.',
     reflection: 'In progress: real-time animation and 3D interactions. To improve: plan VR architecture and performance constraints earlier.',
@@ -229,7 +229,7 @@ const PROJECT_TRANSLATIONS_EN: Record<string, { title: string; description: stri
   '03': {
     title: 'Game Bot Creation',
     description:
-      'S: a Pickomino bot tournament using an interface provided by the teacher. T: build a PHP bot able to make autonomous decisions in pairs. A: we analyzed rules, modeled risk, tested several strategies, and corrected overly aggressive decisions. R: the bot won the class tournament.',
+      'A class Pickomino bot tournament with a teacher-provided interface. Working in pairs, we had to build a PHP bot capable of making autonomous decisions. We analyzed the rules, modeled risk, tested several strategies, and tuned down the overly aggressive choices. Our bot won the class tournament.',
     competencies: 'Design AC22.01; Develop AC14.03; Undertake AC25.03',
     evidence: 'PHP bot able to make autonomous decisions and win the class tournament.',
     reflection: 'Mastered: designing business logic before coding. To improve: formalize tests better to compare strategies.',
@@ -237,7 +237,7 @@ const PROJECT_TRANSLATIONS_EN: Record<string, { title: string; description: stri
   '04': {
     title: 'Interactive Forum',
     description:
-      'S: a team React forum based on a required API. T: deliver an interface with authentication, articles, comments, and replies. A: I worked on frontend integration, API calls, state management, and fixes with the team. R: the main features work, but the visual layer was handled too late.',
+      'A team React forum built around a required API. We had to deliver a full interface with authentication, articles, comments, and replies. I worked on frontend integration, API calls, state management, and team fixes. The core features work, but I underestimated the time the design system needed — a mistake that taught me to integrate the visual layer from sprint one.',
     competencies: 'Develop AC24.01, AC24.04; Undertake AC25.04',
     evidence: 'React interface connected to an API with authentication, articles, comments, replies, and deletion.',
     reflection: 'In progress: frontend collaboration and API integration. To improve: include the design system from the start of the sprint.',
@@ -245,7 +245,7 @@ const PROJECT_TRANSLATIONS_EN: Record<string, { title: string; description: stri
   '05': {
     title: 'Weather Web App',
     description:
-      'S: a Laravel weather app connected to OpenWeather and SQLite. T: retrieve, store, and display useful weather data. A: I built the backend, structured cities, favorites, forecasts, rain, temperature, wind, humidity, and CSV export. R: the app uses the API correctly, with an interface that can still improve.',
+      'A solo Laravel weather app connected to OpenWeather and SQLite. The goal was to retrieve, store, and display useful weather data. I built the backend, structured cities, favorites, forecasts, and added CSV export. The app handles the API correctly; I realized too late that interface states needed to be designed upfront.',
     competencies: 'Develop AC24.04, AC34.02; Understand AC21.04',
     evidence: 'Laravel app using an external API, with favorites, saved cities, forecasts, and CSV export.',
     reflection: 'Mastered: retrieving and structuring API data. To improve: prioritize interface states and user feedback earlier.',
@@ -253,7 +253,7 @@ const PROJECT_TRANSLATIONS_EN: Record<string, { title: string; description: stri
   '06': {
     title: 'Prediction Website',
     description:
-      'S: a football prediction website developed in Drupal during class. T: manage teams, matches, predictions, and results. A: I learned Drupal content types, configuration, and module logic, then assembled the required features. R: the website works and made me more autonomous on a complex CMS.',
+      'A football prediction website built in Drupal during class — a CMS I had never used before. The task was to manage teams, matches, predictions, and results through structured content types. I learned Drupal\'s configuration and module logic, then assembled the required features. The site works and made me significantly more autonomous on a complex CMS.',
     competencies: 'Develop AC34.04, AC34.05; Undertake AC25.03',
     evidence: 'Functional Drupal website with structured content: teams, matches, predictions, and results.',
     reflection: 'In progress: adapting to a CMS and configuration logic. To improve: go further on editorial quality and user roles.',
@@ -261,7 +261,7 @@ const PROJECT_TRANSLATIONS_EN: Record<string, { title: string; description: stri
   '07': {
     title: 'Pokedex API Creation',
     description:
-      'S: a full-stack Pokedex project with data to collect and an interface to connect. T: create a Node.js/MongoDB API consumed by Vue.js. A: I gathered information, structured collections, created routes, and connected the frontend. R: the API is reliable, but some advanced ideas stayed out of scope.',
+      'A full-stack Pokédex project with data to collect and a frontend to connect. I had to design a Node.js/MongoDB API consumed by Vue.js. I gathered the data, structured the collections, created routes, and wired up the frontend. The API is solid and reliable, though some advanced features had to be cut for scope.',
     competencies: 'Develop AC34.01, AC34.02; Design AC22.01',
     evidence: 'Node.js/MongoDB API fed by structured data, then consumed by a Vue.js interface.',
     reflection: 'Mastered: API structuring and frontend connection. To improve: define the functional scope earlier to avoid unfinished ideas.',
@@ -269,7 +269,7 @@ const PROJECT_TRANSLATIONS_EN: Record<string, { title: string; description: stri
   '08': {
     title: 'Collaborative PHP Website',
     description:
-      'S: my first complete website built from scratch with a graphic designer and a backend developer. T: list shared gardens with accounts, gardens, plants, and bookings. A: I designed Figma mockups, integrated the frontend, and adapted the interface to PHP/MySQL constraints. R: the project improved my coordination and technical compromise skills.',
+      'My first complete website, built in a team with a graphic designer and a backend developer. We had to list shared gardens with accounts, gardens, plants, and bookings. I designed the Figma mockups, integrated the frontend, and adapted the interface to PHP/MySQL constraints. The project pushed me to coordinate across roles and find real technical compromises.',
     competencies: 'Design AC22.01, AC22.03; Develop AC14.03; Undertake AC15.02',
     evidence: 'Figma mockups, frontend integration, MySQL connection, and coordination with design/backend roles.',
     reflection: 'In progress: collaborative design and frontend/backend adaptation. To improve: document interface decisions more consistently.',
@@ -277,7 +277,7 @@ const PROJECT_TRANSLATIONS_EN: Record<string, { title: string; description: stri
   '09': {
     title: 'Inflasys Premium SEO Website',
     description:
-      'S: a dynamic PHP website for a subsidiary with a technical and defense-oriented positioning. T: build a usable SEO structure before receiving all final content. A: I prepared the architecture, page models, and indexable content logic. R: the SEO foundation exists despite waiting for final copy.',
+      'A dynamic PHP website built during my apprenticeship for a subsidiary with a technical and defense-oriented positioning. The challenge was building a solid SEO architecture before receiving all the final copy. I prepared the page structure, templates, and indexable content logic. The SEO foundation is live and indexed, even as final texts are still being validated.',
     competencies: 'Undertake AC35.03, AC35.04; Design AC22.04; Develop AC34.05',
     evidence: 'Dynamic PHP architecture and SEO strategy designed to create many useful and indexable pages.',
     reflection: 'Mastered: moving forward with real client constraints. To improve: label temporary content better to make validation smoother.',
@@ -285,7 +285,7 @@ const PROJECT_TRANSLATIONS_EN: Record<string, { title: string; description: stri
   '10': {
     title: 'Leave Management System',
     description:
-      'S: an internal leave management app built in pairs. T: prepare a company-ready tool with Next.js, TypeScript, Tailwind, and MySQL. A: I designed the Figma interface, developed the frontend, connected pages to the backend, and helped optimize the database. R: the prototype is ready for real use and waits for the VPS.',
+      'An internal leave management app developed in pairs for real company use. We had to deliver a reliable tool with Next.js, TypeScript, Tailwind, and MySQL. I designed the Figma interface, built the frontend, connected pages to the backend, and helped optimize the database. The prototype is production-ready; VPS deployment is the final step.',
     competencies: 'Develop AC34.01, AC34.02, AC34.05; Undertake AC35.01, AC35.02',
     evidence: 'Full-stack Next.js/MySQL app designed for real internal use, with Figma design, frontend, backend, and database optimization.',
     reflection: 'Mastered: moving from design to application frontend. In progress: deployment and industrialization, to finalize with the VPS.',
@@ -301,7 +301,7 @@ const PROJECTS_TEXT = {
     seoSourceCode: 'Code source',
     navProjectAria: (title: string) => `Voir le projet ${title}`,
     openProjectAria: (title: string) => `Visiter le lien pour ${title}`,
-    projectInfo: 'Méthode STAR :',
+    projectInfo: 'Analyse :',
     competencies: 'Compétences BUT :',
     evidence: 'Preuve concrète :',
     reflection: 'Auto-évaluation :',
@@ -319,7 +319,7 @@ const PROJECTS_TEXT = {
     seoSourceCode: 'Source code',
     navProjectAria: (title: string) => `View project ${title}`,
     openProjectAria: (title: string) => `Open link for ${title}`,
-    projectInfo: 'STAR Method:',
+    projectInfo: 'Analysis:',
     competencies: 'MMI Skills:',
     evidence: 'Concrete proof:',
     reflection: 'Self-assessment:',

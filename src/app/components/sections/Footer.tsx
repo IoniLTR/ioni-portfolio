@@ -29,7 +29,7 @@ const FOOTER_TEXT = {
   fr: {
     pagesHeading: "Pages",
     pagesAria: "Pages principales",
-    networksHeading: "Reseaux",
+    networksHeading: "Réseaux",
     networksAria: "Reseaux sociaux",
     slogan: "BUT3 MMI option DWDI, alternant développeur web chez Ze-com.",
     projectsLink: "Projets",
